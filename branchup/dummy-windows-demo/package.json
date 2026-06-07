@@ -1,0 +1,29 @@
+{
+  "name": "dummy-windows-demo",
+  "version": "1.0.0",
+  "description": "A demo project using dummy data to create various windows.",
+  "main": "src/App.tsx",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "keywords": [
+    "dummy",
+    "windows",
+    "demo"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-scripts": "4.0.3",
+    "react-navigation": "^4.4.4"
+  },
+  "devDependencies": {
+    "typescript": "^4.1.2",
+    "babel": "^7.12.0"
+  }
+}

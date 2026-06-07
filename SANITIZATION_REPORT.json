@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-06-07T18:51:54.744454+00:00",
+  "target_repo": "altakori/branchup-pathflow",
+  "title": "BranchUp / Pathflow",
+  "source": "weaversbrain-project/branchup + weaversbrain-project/pathflow",
+  "redactions": [
+    "branchup/.git/ removed",
+    "branchup/.env.production removed",
+    "branchup/dummy-windows-demo/src/data/ removed",
+    "branchup private production host/IP fallback redacted to localhost",
+    "pathflow/.git/ removed"
+  ],
+  "scan": {
+    "file_count": 117,
+    "total_bytes": 923159,
+    "findings": []
+  }
+}
