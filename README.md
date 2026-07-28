@@ -90,8 +90,9 @@ npm run dev
 
 브라우저에서 `http://localhost:3100`을 열고 390–420px 모바일 뷰포트로 확인하는 것을 권장합니다.
 
+프로덕션 빌드 확인:
+
 ```bash
-npm run lint
 npm run build
 ```
 
