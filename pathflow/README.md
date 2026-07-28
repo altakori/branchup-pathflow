@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="../docs/images/pathflow-hero.jpg" alt="PATHFLOW — 당신의 왜가 새로운 커리큘럼이 되도록" width="100%" />
+  <img src="../docs/images/pathflow-hero.jpg" alt="PATHFLOW — 당신의 ‘왜?’가 새로운 커리큘럼이 되도록" width="100%" />
 
   <h1>PATHFLOW</h1>
   <h3>당신의 ‘왜?’가 새로운 커리큘럼이 되도록</h3>
@@ -48,4 +48,4 @@ pathflow/
 
 ---
 
-> Presentation source: Seoul National University Data Venture 2025-2 final presentation. Images in this README were selected from the user-provided final deck for portfolio presentation.
+> Presentation source: Data Venture 2025-2 final presentation. Images in this README were selected from the user-provided final deck and sanitized for portfolio presentation. The repository does not grant reuse rights to the original deck or its assets.

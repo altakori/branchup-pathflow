@@ -1,15 +1,16 @@
 <div align="center">
-  <img src="docs/images/pathflow-hero.jpg" alt="PATHFLOW — 당신의 왜가 새로운 커리큘럼이 되도록" width="100%" />
+  <img src="docs/images/pathflow-hero.jpg" alt="PATHFLOW — 당신의 ‘왜?’가 새로운 커리큘럼이 되도록" width="100%" />
 
   <h1>PATHFLOW</h1>
   <h3>당신의 ‘왜?’가 새로운 커리큘럼이 되도록</h3>
   <p><strong>흐름은 자유롭게, 학습은 체계적으로.</strong></p>
   <p>관심사·질문·오답에 반응해 다음 학습 경로를 설계하는 AI 언어 학습 경험</p>
+  <p><em>PATHFLOW는 제품 콘셉트이며, 이 저장소에서 실행 가능한 코드는 BranchUp 프런트엔드 프로토타입입니다.</em></p>
 
   <p>
     <img alt="AI" src="https://img.shields.io/badge/AI-Personalized_Learning-6C3BF5?style=flat-square" />
     <img alt="EdTech" src="https://img.shields.io/badge/EdTech-Dynamic_Curriculum-A855F7?style=flat-square" />
-    <img alt="Next.js" src="https://img.shields.io/badge/Prototype-Next.js_16-111111?style=flat-square&logo=nextdotjs" />
+    <img alt="BranchUp Prototype: Next.js 16" src="https://img.shields.io/badge/BranchUp_Prototype-Next.js_16-111111?style=flat-square&logo=nextdotjs" />
     <img alt="TypeScript" src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
   </p>
 </div>

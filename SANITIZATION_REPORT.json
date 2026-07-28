@@ -1,18 +1,90 @@
 {
-  "generated_at": "2026-06-07T18:51:54.744454+00:00",
+  "generated_at": "2026-07-29T04:31:42+09:00",
   "target_repo": "altakori/branchup-pathflow",
-  "title": "BranchUp / Pathflow",
-  "source": "weaversbrain-project/branchup + weaversbrain-project/pathflow",
+  "title": "BranchUp / PATHFLOW public portfolio snapshot",
+  "scan_scope": "tracked release-candidate tree; excludes Git history",
   "redactions": [
     "branchup/.git/ removed",
     "branchup/.env.production removed",
     "branchup/dummy-windows-demo/src/data/ removed",
     "branchup private production host/IP fallback redacted to localhost",
-    "pathflow/.git/ removed"
+    "pathflow/.git/ removed",
+    "docs/images/pathflow-hero.jpg team and institution attribution row replaced with a portfolio-safe edition"
   ],
   "scan": {
-    "file_count": 117,
-    "total_bytes": 923159,
-    "findings": []
-  }
+    "tracked_file_count": 127,
+    "total_bytes_excluding_report": 1980364,
+    "filename_findings": [],
+    "content_findings": [],
+    "image_count": 14,
+    "sensitive_image_metadata_findings": [],
+    "benign_image_metadata": [
+      {
+        "path": "branchup/public/placeholder.jpg",
+        "description": "1x1 placeholder containing only orientation and 72 DPI resolution tags"
+      }
+    ],
+    "readme_images": [
+      {
+        "path": "docs/images/ai-coach.jpg",
+        "width": 2000,
+        "height": 1125,
+        "exif_entries": 0
+      },
+      {
+        "path": "docs/images/nearest-neighbor.jpg",
+        "width": 2000,
+        "height": 1125,
+        "exif_entries": 0
+      },
+      {
+        "path": "docs/images/pathflow-hero.jpg",
+        "width": 2000,
+        "height": 1125,
+        "exif_entries": 0
+      },
+      {
+        "path": "docs/images/personal-learning-route.jpg",
+        "width": 2000,
+        "height": 1125,
+        "exif_entries": 0
+      },
+      {
+        "path": "docs/images/quality-pipeline.jpg",
+        "width": 2000,
+        "height": 1125,
+        "exif_entries": 0
+      },
+      {
+        "path": "docs/images/user-workflow-overview.jpg",
+        "width": 2000,
+        "height": 1125,
+        "exif_entries": 0
+      },
+      {
+        "path": "docs/images/workflow-ai-coach.jpg",
+        "width": 2000,
+        "height": 1125,
+        "exif_entries": 0
+      },
+      {
+        "path": "docs/images/workflow-live-curriculum.jpg",
+        "width": 2000,
+        "height": 1125,
+        "exif_entries": 0
+      },
+      {
+        "path": "docs/images/workflow-onboarding.jpg",
+        "width": 2000,
+        "height": 1125,
+        "exif_entries": 0
+      }
+    ],
+    "visual_review": "Nine README images reviewed; the public hero no longer displays the team/institution attribution row."
+  },
+  "limitations": [
+    "This scan does not establish copyright, team permission, or redistribution rights.",
+    "Git commit author metadata and superseded blobs in repository history are outside this tracked-tree scan.",
+    "The original presentation PDF is not tracked in this repository."
+  ]
 }
