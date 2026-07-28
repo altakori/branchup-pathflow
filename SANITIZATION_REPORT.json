@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-07-29T04:21:53+09:00",
+  "generated_at": "2026-07-29T04:31:42+09:00",
   "target_repo": "altakori/branchup-pathflow",
   "title": "BranchUp / PATHFLOW public portfolio snapshot",
   "scan_scope": "tracked release-candidate tree; excludes Git history",
@@ -13,7 +13,7 @@
   ],
   "scan": {
     "tracked_file_count": 127,
-    "total_bytes_excluding_report": 1982450,
+    "total_bytes_excluding_report": 1980364,
     "filename_findings": [],
     "content_findings": [],
     "image_count": 14,
