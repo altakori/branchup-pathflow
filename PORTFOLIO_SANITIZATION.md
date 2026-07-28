@@ -13,3 +13,8 @@ Excluded or blocked extreme-risk material includes env/secret files, credentials
 - branchup/dummy-windows-demo/src/data/ removed
 - branchup private production host/IP fallback redacted to localhost
 - pathflow/.git/ removed
+- docs/images/pathflow-hero.jpg team and institution attribution row replaced with a portfolio-safe edition
+
+## Scan boundary
+
+`SANITIZATION_REPORT.json` covers the tracked-tree filenames, text patterns, and image metadata in the current release candidate. It does not establish copyright, team permission, or redistribution rights, and it does not remove historical Git author metadata or superseded blobs from repository history.

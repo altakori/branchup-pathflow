@@ -64,23 +64,13 @@ npm run start   # 빌드 산출물 실행 (포트 3100)
 npm run preview # build 후 결과를 3100번 포트에서 확인
 ```
 
-### 백엔드(API) 서버 실행
-```bash
-cd branchup-backend
-npm install
-npm start        # 기본 포트 3000
-```
-- `.env` 또는 실행 명령어에서 `PORT`를 지정하면 다른 포트로 노출할 수 있습니다.
+### 공개 스냅샷 범위
 
-### 기타 스크립트
-```bash
-npm run lint    # ESLint 검사 (타입 오류 무시 설정: next.config.mjs 참고)
-```
+이 저장소에는 BranchUp 프런트엔드 프로토타입만 포함되어 있으며, 진행도와 레슨 완료를 처리하는 API 서버는 포함되어 있지 않습니다. 화면과 로컬 퀴즈 흐름은 실행할 수 있지만, 서버가 없으면 진행도 불러오기와 레슨 완료 동기화에는 오류 안내가 표시됩니다.
 
-## 환경 변수
-- `NEXT_PUBLIC_BACKEND_URL`: 진행도/레슨 API의 베이스 URL.
-  - 로컬 개발 → `.env.local`에 `http://localhost:3000`
-  - EC2/프로덕션 → `.env.production`에 `http://localhost:3000` (또는 실제 도메인)
+API를 별도로 준비한 경우 `.env.local`의 `NEXT_PUBLIC_BACKEND_URL`에 베이스 URL을 지정할 수 있습니다. 지정하지 않으면 프런트엔드는 `http://localhost:3000`을 사용합니다.
+
+현재 `package.json`에는 lint 스크립트가 남아 있지만 ESLint 패키지는 공개 스냅샷에 포함되어 있지 않습니다. 검증된 명령은 `npm run build`입니다.
 
 ## 핵심 구성 요소 안내
 - `app/page.tsx`: 홈 화면 컨테이너. 브랜치 생성 트리거와 레슨 선택 상태를 관리합니다.
