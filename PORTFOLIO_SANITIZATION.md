@@ -1,6 +1,6 @@
-# BranchUp / Pathflow — private sanitized snapshot
+# BranchUp / PATHFLOW — sanitized portfolio snapshot
 
-This private repository is a sanitized portfolio-preparation snapshot. It is not a public redistribution target. Before making any part public, re-check organization/team permission, licensing, secrets, personal information, datasets, model weights, and medical/private artifacts.
+This public repository is a sanitized portfolio snapshot of BranchUp and PATHFLOW. It does not grant redistribution rights to the original organization repositories or presentation assets. Reuse still requires an independent check of team permission, licensing, personal information, and third-party materials.
 
 ## Sanitization policy
 
